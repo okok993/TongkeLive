@@ -30,25 +30,25 @@
 ## 安装包
 
 - 1.2.1 正式包：[TongkeLive-1.2.1.apk](dist/TongkeLive-1.2.1.apk)（`versionCode 27`）
-- 1.2.0 正式包：[TongkeLive-1.2.0.apk](dist/TongkeLive-1.2.0.apk)（`versionCode 26`）
-- 1.1.1 正式包：[TongkeLive-1.1.1.apk](dist/TongkeLive-1.1.1.apk)（`versionCode 25`）
-- 1.1.0 正式包：[TongkeLive-1.1.0.apk](dist/TongkeLive-1.1.0.apk)（`versionCode 24`）
-- 1.0.0 正式包：[TongkeLive-1.0.0.apk](dist/TongkeLive-1.0.0.apk)（`versionCode 23`）
+- 1.2.0 正式包：[TongkeLive-1.2.0.apk](https://github.com/okok993/TongkeLive/releases/download/v1.2.0/TongkeLive-1.2.0.apk)（`versionCode 26`）
+- 1.1.1 正式包：[TongkeLive-1.1.1.apk](https://github.com/okok993/TongkeLive/releases/download/v1.1.1/TongkeLive-1.1.1.apk)（`versionCode 25`）
+- 1.1.0 正式包：[TongkeLive-1.1.0.apk](https://github.com/okok993/TongkeLive/releases/download/v1.1.0/TongkeLive-1.1.0.apk)（`versionCode 24`）
+- 1.0.0 正式包：[TongkeLive-1.0.0.apk](https://github.com/okok993/TongkeLive/releases/download/v1.0.0/TongkeLive-1.0.0.apk)（`versionCode 23`）
 
 历史版本：
 
-- 0.13.9 正式包：[DualLive-0.13.9.apk](dist/DualLive-0.13.9.apk)
-- 0.13.8 正式包：[DualLive-0.13.8.apk](dist/DualLive-0.13.8.apk)
-- 0.13.7 正式包：[DualLive-0.13.7.apk](dist/DualLive-0.13.7.apk)
-- 0.13.6 正式包：[DualLive-0.13.6.apk](dist/DualLive-0.13.6.apk)
-- 0.13.5 正式包：[DualLive-0.13.5.apk](dist/DualLive-0.13.5.apk)（14,213,646 字节），SHA-256 `380b73696e6fbd31d67f419f7eb67d38bde553843a9f5150890e3c0ebdbe3bab`。
-- 0.13.5 调试包：[DualLive-0.13.5-debug.apk](dist/DualLive-0.13.5-debug.apk)（21,362,703 字节），SHA-256 `5f1b46bf8252ffde27e3861185aba4b7ae4c48717627c061d35104397cbe8b6e`。
+- 0.13.9 正式包：[DualLive-0.13.9.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.9/DualLive-0.13.9.apk)
+- 0.13.8 正式包：[DualLive-0.13.8.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.8/DualLive-0.13.8.apk)
+- 0.13.7 正式包：[DualLive-0.13.7.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.7/DualLive-0.13.7.apk)
+- 0.13.6 正式包：[DualLive-0.13.6.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.6/DualLive-0.13.6.apk)
+- 0.13.5 正式包：[DualLive-0.13.5.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.5/DualLive-0.13.5.apk)（14,213,646 字节），SHA-256 `380b73696e6fbd31d67f419f7eb67d38bde553843a9f5150890e3c0ebdbe3bab`。
+- 0.13.5 调试包：`DualLive-0.13.5-debug.apk`（21,362,703 字节），SHA-256 `5f1b46bf8252ffde27e3861185aba4b7ae4c48717627c061d35104397cbe8b6e`；调试包不随仓库发布。
 
-- 0.13.4 正式安装包（保留用于回退对比）：[dist/DualLive-0.13.4.apk](dist/DualLive-0.13.4.apk)（14,213,646 字节，约 13.56 MiB，release）
-- 0.13.4 调试包：[dist/DualLive-0.13.4-debug.apk](dist/DualLive-0.13.4-debug.apk)（21,360,303 字节，约 20.37 MiB）
+- 0.13.4 正式安装包（保留用于回退对比）：[DualLive-0.13.4.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.4/DualLive-0.13.4.apk)（14,213,646 字节，约 13.56 MiB，release）
+- 0.13.4 调试包：`DualLive-0.13.4-debug.apk`（21,360,303 字节，约 20.37 MiB）；调试包不随仓库发布。
 - 0.13.4 正式包 SHA-256：`012ba3a7df31cc61c4f99e5229ef0cbb9fd96dfabfcff2e5d462b246ab797a3c`
 - 0.13.4 调试包 SHA-256：`156c7456ba0ebb242be2268d1ef47192fe1d2c4098ca3a87564bfc12d6cdd72d`
-- 更早的 [dist/DualLive-0.13.3.apk](dist/DualLive-0.13.3.apk)（14,197,262 字节，SHA-256 `d4c8d5429b4dd035062aec3fac641222cd3ef8774385d357afddf302cd5f809b`）仍保留在 dist，便于回退对比。
+- 更早的 [DualLive-0.13.3.apk](https://github.com/okok993/TongkeLive/releases/download/v0.13.3/DualLive-0.13.3.apk)（14,197,262 字节，SHA-256 `d4c8d5429b4dd035062aec3fac641222cd3ef8774385d357afddf302cd5f809b`）同样放在 Releases，便于回退对比。
 
 安装：把 APK 传到平板点开安装（纯净模式拦截时在 设置 → 安全 → 更多安全设置 关闭纯净模式并允许外部来源安装）；或 USB 打开开发者选项/USB 调试后双击 [install-via-adb.bat](install-via-adb.bat)。这台平板必须用非流式安装：
 
