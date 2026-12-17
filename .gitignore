@@ -1,0 +1,15 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+.kotlin/
+*.log
+
+# 本地工具链与临时产物，不随仓库发布
+tools/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
