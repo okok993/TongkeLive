@@ -1,6 +1,9 @@
 # 致谢与参考来源
 
-同刻直播（Tongke Live）按 **GPL-3.0-or-later** 发布，完整条款见 [LICENSE](LICENSE)。
+同刻直播（Tongke Live）
+Copyright (C) 2026 okok993
+
+本项目按 **GPL-3.0-or-later** 发布，完整条款见 [LICENSE](LICENSE)。
 
 ## 参考的开源项目
 
